@@ -18,3 +18,6 @@
 .hero-band .hero>div:first-child::before{background:radial-gradient(ellipse at 40% 50%,#303030f0 0%,#303030bf 47%,#30303000 76%)}
 
 .actual-preview img{display:block;width:100%;height:auto}
+
+/* One language switch in the existing header position. */
+.lang-switch{display:flex;align-items:center;gap:8px;white-space:nowrap;border-left:1px solid var(--line);padding-left:20px;flex-shrink:0}.lang-switch .lang{border:0;padding:5px 0;line-height:1.5}.lang-switch .lang[aria-current="page"]{color:var(--text);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent)}.lang-separator{font-size:12px;color:var(--muted);opacity:.55}@media(max-width:850px){.lang-switch{padding-left:12px;gap:7px}}@media(max-width:540px){.nav{gap:12px}.lang-switch{border:0;padding-left:0;gap:7px}}
