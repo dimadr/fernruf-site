@@ -8,6 +8,7 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="alternate" hreflang="de" href="de.html">
   <link rel="alternate" hreflang="en" href="index.html">
   <script defer src="assets/field.js"></script>
   <meta property="og:type" content="website">
@@ -43,6 +44,8 @@
           <span class="lang-separator" aria-hidden="true">/</span>
           <a class="lang" href="ru.html" lang="ru" hreflang="ru">RU</a>
           <span class="lang-separator" aria-hidden="true">/</span>
+          <a class="lang" href="de.html" lang="de" hreflang="de">DE</a>
+          <span class="lang-separator" aria-hidden="true">/</span>
           <a class="lang" href="zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a>
         </div>
       </div>
@@ -56,23 +59,23 @@
       <div class="wrap">
         <div class="hero">
           <div>
-            <div class="eyebrow"><i class="dot"></i> macOS · Windows · v0.8.6 RC</div>
+            <div class="eyebrow"><i class="dot"></i> macOS · Windows · Linux · v0.9.0</div>
             <h1>你的服务器。<br>你的密钥。<br><span>你的基础设施。</span></h1>
             <p class="lead">SSH、实时服务器监控与双栏 SFTP 文件管理，集于一款基于系统 OpenSSH 的本地优先桌面应用。</p>
             <div class="actions">
-              <a class="btn primary" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc/Fernruf_0.8.6_aarch64.dmg">下载 macOS 版 ↓</a>
-              <a class="btn" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-setup.exe">下载 Windows 版 ↓</a>
+              <a class="btn primary" href="#platforms">下载 v0.9.0 ↓</a>
+              <a class="btn" href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0">GitHub 发布页 v0.9.0 ↗</a>
             </div>
             <div class="small">
-              免费下载 · <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc">macOS 13+ (Apple Silicon)</a> · <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc-windows">Windows 10/11 x64</a><br>
-              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-portable.zip">Windows · 便携版 ZIP ↓</a>
+              免费下载 · 三大平台核心功能完全一致<br>
+              macOS <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/Fernruf_0.9.0_aarch64.dmg">DMG</a> · Windows <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-setup.exe">安装包</a> / <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-portable.zip">ZIP</a> · Linux <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.deb">DEB</a> / <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.AppImage">AppImage</a> · <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA-256</a>
             </div>
           </div>
           <div>
             <div class="demo actual-preview">
-              <img src="assets/dashboard.webp" width="1260" height="1037" alt="macOS 上的 Fernruf 服务器管理面板" decoding="async">
+              <img src="assets/dashboard.webp" width="1260" height="1037" alt="Fernruf 服务器管理面板" decoding="async">
             </div>
-            <div class="caption">Fernruf 实际界面 · macOS</div>
+            <div class="caption">Fernruf 实际界面 · macOS、Windows 与 Linux 功能一致</div>
           </div>
         </div>
       </div>
@@ -115,7 +118,7 @@
           <article class="card">
             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></div>
             <h3>应用锁与主机验证</h3>
-            <p>支持 PIN、macOS Touch ID，以及连接时手动确认主机密钥指纹。</p>
+            <p>全平台支持 6 位 PIN 锁（macOS 另支持 Touch ID）、系统密钥存储以及连接时明确的主机指纹确认。</p>
           </article>
           <article class="card">
             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v9"/></svg></div>
@@ -128,54 +131,86 @@
       <section class="section" id="platforms">
         <span class="section-kicker">版本下载</span>
         <h2>一款产品，三大平台。</h2>
-        <p class="intro">Fernruf 0.8.6 RC 已支持 macOS 和 Windows。Linux 版正在规划中。</p>
+        <p class="intro">Fernruf 0.9.0 使 macOS、Windows 与 Linux 同步至同一版本号，并提供完全一致的核心功能：SSH、实时监控、历史图表、双栏 SFTP、工作区、备份、同步、应用锁及四种界面语言（EN、RU、DE、ZH-CN）。</p>
         <div class="platforms">
           <article class="platform active">
             <div class="platform-head">
               <h3>macOS</h3>
-              <span class="status live">已发布 · RC</span>
+              <span class="status live">已发布 · v0.9.0</span>
             </div>
-            <p class="platform-spec">macOS 13+ · Apple Silicon · ARM64 · DMG</p>
+            <p class="platform-spec">macOS 13+ · Apple Silicon (ARM64) · DMG</p>
             <div class="platform-actions">
-              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc/Fernruf_0.8.6_aarch64.dmg">下载 DMG ↓</a>
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/Fernruf_0.9.0_aarch64.dmg">下载 DMG ↓</a>
             </div>
             <div class="platform-meta">
-              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc">发布说明 ↗</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0">发布说明 ↗</a>
             </div>
             <div class="platform-note">
-              采用 ad-hoc 签名，未经 Apple 公证。0.8.6 RC 改进了 SFTP 重命名安全性、备份和同步可靠性、应用锁以及 SSH 进程清理。三项原生验收均已在 macOS 27.3 上通过，使用产品代码未变更的隔离测试 APP。
+              打开 DMG 映像并将 Fernruf 拖入“应用程序”。使用系统 OpenSSH。采用 ad-hoc 签名且未经 Apple 公证，首次启动时系统可能会显示 Gatekeeper 警告。
             </div>
           </article>
 
           <article class="platform active">
             <div class="platform-head">
               <h3>Windows</h3>
-              <span class="status live">已发布 · RC</span>
+              <span class="status live">已发布 · v0.9.0</span>
             </div>
-            <p class="platform-spec">Windows 10/11 · x64 · NSIS / 便携版 ZIP</p>
+            <p class="platform-spec">Windows 10/11 · x64 · NSIS / 便携版</p>
             <div class="platform-actions">
-              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-setup.exe">下载安装包 ↓</a>
-              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-portable.zip">便携版 ZIP ↓</a>
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-setup.exe">安装程序 .exe ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-portable.zip">便携版 ZIP ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf.exe">Fernruf.exe ↓</a>
             </div>
             <div class="platform-meta">
-              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/SHA256SUMS.release">SHA-256</a>
-              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc-windows">发布说明 ↗</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0-windows">发布说明 ↗</a>
             </div>
             <div class="platform-note">
-              Fernruf Windows 0.8.6 RC。安装包未经代码签名，首次运行时 Windows 可能提示 SmartScreen 警告。
+              运行 NSIS 安装程序、解压便携版 ZIP，或直接运行独立版 <code>Fernruf.exe</code>（与压缩包内可执行文件相同）。使用 Windows OpenSSH。二进制文件未签名，首次运行可能触发 SmartScreen 警告。
             </div>
           </article>
 
-          <article class="platform">
+          <article class="platform active">
             <div class="platform-head">
               <h3>Linux</h3>
-              <span class="status">已列入计划</span>
+              <span class="status live">已发布 · v0.9.0</span>
             </div>
-            <p class="platform-spec">Linux 桌面系统 · x86_64 / ARM64</p>
+            <p class="platform-spec">Debian 13 / Ubuntu 26.04 · x86-64 · DEB / AppImage</p>
+            <div class="platform-actions">
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.deb">下载 .deb ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.AppImage">AppImage ↓</a>
+            </div>
+            <div class="platform-meta">
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0-linux">发布说明 ↗</a>
+            </div>
             <div class="platform-note">
-              正在评估桌面环境兼容性及各主流发行版的原生打包方案。
+              可通过 <code>sudo apt install ./Fernruf_0.9.0_amd64.deb</code> 安装，或为 AppImage 赋予执行权限（<code>chmod +x</code>）后运行。使用系统 OpenSSH。测试说明：休眠与唤醒过程中的 App Lock 行为仍需在物理 x86-64 硬件上验证。
             </div>
           </article>
+        </div>
+
+        <div class="verify-box">
+          <div class="verify-head">
+            <h3>验证下载文件</h3>
+            <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">下载 SHA256SUMS ↓</a>
+          </div>
+          <p class="verify-desc">将 <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA256SUMS</a> 中的校验值与本地下载目录计算的 SHA-256 值进行比对（如有需要请替换为对应文件名）。</p>
+          <div class="verify-grid">
+            <div class="verify-item">
+              <span class="verify-label">macOS</span>
+              <pre><code>shasum -a 256 Fernruf_0.9.0_aarch64.dmg</code></pre>
+            </div>
+            <div class="verify-item">
+              <span class="verify-label">Windows PowerShell</span>
+              <pre><code>Get-FileHash -Algorithm SHA256 .\Fernruf_0.9.0_x64-setup.exe</code></pre>
+            </div>
+            <div class="verify-item">
+              <span class="verify-label">Linux</span>
+              <pre><code>sha256sum Fernruf_0.9.0_amd64.AppImage</code></pre>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -216,7 +251,8 @@
         <a href="https://github.com/dimadr/Fernruf">GitHub</a> ·
         <a href="index.html" lang="en">English</a> ·
         <a href="ru.html" lang="ru">Русский</a> ·
-        <span class="footer-version">v0.8.6</span>
+        <a href="de.html" lang="de">Deutsch</a> ·
+        <span class="footer-version">v0.9.0</span>
       </span>
     </div>
   </footer>

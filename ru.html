@@ -8,6 +8,7 @@
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="de" href="de.html">
   <link rel="alternate" hreflang="zh-Hans" href="zh.html">
   <script defer src="assets/field.js"></script>
   <meta property="og:type" content="website">
@@ -43,6 +44,8 @@
           <span class="lang-separator" aria-hidden="true">/</span>
           <a class="lang" href="ru.html" lang="ru" hreflang="ru" aria-current="page">RU</a>
           <span class="lang-separator" aria-hidden="true">/</span>
+          <a class="lang" href="de.html" lang="de" hreflang="de">DE</a>
+          <span class="lang-separator" aria-hidden="true">/</span>
           <a class="lang" href="zh.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
         </div>
       </div>
@@ -56,23 +59,23 @@
       <div class="wrap">
         <div class="hero">
           <div>
-            <div class="eyebrow"><i class="dot"></i> macOS · Windows · v0.8.6 RC</div>
+            <div class="eyebrow"><i class="dot"></i> macOS · Windows · Linux · v0.9.0</div>
             <h1>Ваши серверы.<br>Ваши ключи.<br><span>Ваша инфраструктура.</span></h1>
             <p class="lead">SSH, мониторинг серверов и двухпанельный SFTP. Одно локальное приложение на базе системного OpenSSH.</p>
             <div class="actions">
-              <a class="btn primary" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc/Fernruf_0.8.6_aarch64.dmg">Скачать для macOS ↓</a>
-              <a class="btn" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-setup.exe">Скачать для Windows ↓</a>
+              <a class="btn primary" href="#platforms">Скачать v0.9.0 ↓</a>
+              <a class="btn" href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0">Релиз v0.9.0 на GitHub ↗</a>
             </div>
             <div class="small">
-              Бесплатно · <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc">macOS 13+ (Apple Silicon)</a> · <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc-windows">Windows 10/11 x64</a><br>
-              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-portable.zip">Windows · Портативная версия ZIP ↓</a>
+              Бесплатно · Одинаковый функционал на всех трёх платформах<br>
+              macOS <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/Fernruf_0.9.0_aarch64.dmg">DMG</a> · Windows <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-setup.exe">Установщик</a> / <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-portable.zip">ZIP</a> · Linux <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.deb">DEB</a> / <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.AppImage">AppImage</a> · <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA-256</a>
             </div>
           </div>
           <div>
             <div class="demo actual-preview">
-              <img src="assets/dashboard.webp" width="1260" height="1037" alt="Fernruf — панель управления серверами на macOS" decoding="async">
+              <img src="assets/dashboard.webp" width="1260" height="1037" alt="Fernruf — панель управления серверами" decoding="async">
             </div>
-            <div class="caption">Реальный интерфейс Fernruf · macOS</div>
+            <div class="caption">Реальный интерфейс Fernruf · Единый функционал на macOS, Windows и Linux</div>
           </div>
         </div>
       </div>
@@ -115,7 +118,7 @@
           <article class="card">
             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></div>
             <h3>Блокировка и доверие SSH</h3>
-            <p>PIN-код, Touch ID на macOS и явное подтверждение отпечатка ключа хоста.</p>
+            <p>Шестизначный PIN на всех платформах (плюс Touch ID на macOS), системное хранилище секретов и явное подтверждение отпечатка ключа хоста.</p>
           </article>
           <article class="card">
             <div class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v9"/></svg></div>
@@ -128,54 +131,86 @@
       <section class="section" id="platforms">
         <span class="section-kicker">Релизы</span>
         <h2>Один продукт. Три платформы.</h2>
-        <p class="intro">Fernruf 0.8.6 RC доступен для macOS и Windows. Версия для Linux в планах.</p>
+        <p class="intro">Fernruf 0.9.0 объединяет macOS, Windows и Linux под единым номером версии и с одинаковым функционалом: SSH, мониторинг, история, двухпанельный SFTP, рабочие пространства, резервные копии, синхронизация, App Lock и четыре языка интерфейса (EN, RU, DE, ZH-CN).</p>
         <div class="platforms">
           <article class="platform active">
             <div class="platform-head">
               <h3>macOS</h3>
-              <span class="status live">Доступно · RC</span>
+              <span class="status live">Доступно · v0.9.0</span>
             </div>
-            <p class="platform-spec">macOS 13+ · Apple Silicon · ARM64 · DMG</p>
+            <p class="platform-spec">macOS 13+ · Apple Silicon (ARM64) · DMG</p>
             <div class="platform-actions">
-              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc/Fernruf_0.8.6_aarch64.dmg">Скачать DMG ↓</a>
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/Fernruf_0.9.0_aarch64.dmg">Скачать DMG ↓</a>
             </div>
             <div class="platform-meta">
-              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc">Описание релиза ↗</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0">Описание релиза ↗</a>
             </div>
             <div class="platform-note">
-              Подпись ad-hoc, без нотариализации. В 0.8.6 RC улучшены безопасность переименования SFTP, надёжность резервного копирования и синхронизации, App Lock и завершение процессов SSH. Все три нативные проверки прошли на macOS 27.3 в изолированном тестовом APP с неизменённым рабочим кодом.
+              Откройте образ DMG и перетащите Fernruf в «Программы». Использует системный OpenSSH. Приложение имеет ad-hoc подпись без нотариализации Apple; система может показать предупреждение Gatekeeper.
             </div>
           </article>
 
           <article class="platform active">
             <div class="platform-head">
               <h3>Windows</h3>
-              <span class="status live">Доступно · RC</span>
+              <span class="status live">Доступно · v0.9.0</span>
             </div>
-            <p class="platform-spec">Windows 10/11 · x64 · NSIS / Portable ZIP</p>
+            <p class="platform-spec">Windows 10/11 · x64 · NSIS / Portable</p>
             <div class="platform-actions">
-              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-setup.exe">Установщик .exe ↓</a>
-              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/Fernruf_0.8.6_x64-portable.zip">Portable ZIP ↓</a>
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-setup.exe">Установщик .exe ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf_0.9.0_x64-portable.zip">Portable ZIP ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/Fernruf.exe">Fernruf.exe ↓</a>
             </div>
             <div class="platform-meta">
-              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.8.6-rc-windows/SHA256SUMS.release">SHA-256</a>
-              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.8.6-rc-windows">Описание релиза ↗</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-windows/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0-windows">Описание релиза ↗</a>
             </div>
             <div class="platform-note">
-              Fernruf 0.8.6 RC для Windows x64. Сборки не подписаны; при первом запуске Windows может показать предупреждение SmartScreen.
+              Запустите установщик NSIS, распакуйте Portable ZIP или используйте отдельный <code>Fernruf.exe</code> (тот же файл, что и в архиве). Использует Windows OpenSSH. Сборки не подписаны; SmartScreen может показать предупреждение.
             </div>
           </article>
 
-          <article class="platform">
+          <article class="platform active">
             <div class="platform-head">
               <h3>Linux</h3>
-              <span class="status">Запланировано</span>
+              <span class="status live">Доступно · v0.9.0</span>
             </div>
-            <p class="platform-spec">Настольный Linux · x86_64 / ARM64</p>
+            <p class="platform-spec">Debian 13 / Ubuntu 26.04 · x86-64 · DEB / AppImage</p>
+            <div class="platform-actions">
+              <a class="btn primary sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.deb">Скачать .deb ↓</a>
+              <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/Fernruf_0.9.0_amd64.AppImage">AppImage ↓</a>
+            </div>
+            <div class="platform-meta">
+              <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0-linux/SHA256SUMS">SHA-256</a>
+              <a href="https://github.com/dimadr/Fernruf/releases/tag/v0.9.0-linux">Описание релиза ↗</a>
+            </div>
             <div class="platform-note">
-              Оценивается совместимость окружений рабочего стола и подготовка пакетов для основных дистрибутивов.
+              Установите через <code>sudo apt install ./Fernruf_0.9.0_amd64.deb</code> или сделайте AppImage исполняемым (<code>chmod +x</code>). Использует системный OpenSSH. Примечание по тестированию: поведение App Lock при переходе в сон и выходе из него на физическом x86-64 ещё требует проверки.
             </div>
           </article>
+        </div>
+
+        <div class="verify-box">
+          <div class="verify-head">
+            <h3>Проверка контрольных сумм</h3>
+            <a class="btn sm" href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">Скачать SHA256SUMS ↓</a>
+          </div>
+          <p class="verify-desc">Сравните хеш из файла <a href="https://github.com/dimadr/Fernruf/releases/download/v0.9.0/SHA256SUMS">SHA256SUMS</a> с локальной суммой SHA-256, выполнив команду в каталоге загрузки (подставьте имя нужного файла).</p>
+          <div class="verify-grid">
+            <div class="verify-item">
+              <span class="verify-label">macOS</span>
+              <pre><code>shasum -a 256 Fernruf_0.9.0_aarch64.dmg</code></pre>
+            </div>
+            <div class="verify-item">
+              <span class="verify-label">Windows PowerShell</span>
+              <pre><code>Get-FileHash -Algorithm SHA256 .\Fernruf_0.9.0_x64-setup.exe</code></pre>
+            </div>
+            <div class="verify-item">
+              <span class="verify-label">Linux</span>
+              <pre><code>sha256sum Fernruf_0.9.0_amd64.AppImage</code></pre>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -215,8 +250,9 @@
       <span>
         <a href="https://github.com/dimadr/Fernruf">GitHub</a> ·
         <a href="index.html" lang="en">English</a> ·
+        <a href="de.html" lang="de">Deutsch</a> ·
         <a href="zh.html" lang="zh-Hans">中文</a> ·
-        <span class="footer-version">v0.8.6</span>
+        <span class="footer-version">v0.9.0</span>
       </span>
     </div>
   </footer>
